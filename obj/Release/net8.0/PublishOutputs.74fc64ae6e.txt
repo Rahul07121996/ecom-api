@@ -1,0 +1,11 @@
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\EcomAPI.exe
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\appsettings.Development.json
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\appsettings.json
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\EcomAPI.dll
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\EcomAPI.deps.json
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\EcomAPI.runtimeconfig.json
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\EcomAPI.pdb
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\Microsoft.OpenApi.dll
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.Swagger.dll
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\azure\ecomAPI\EcomAPI\bin\Release\net8.0\publish\Swashbuckle.AspNetCore.SwaggerUI.dll

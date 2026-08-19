@@ -1,0 +1,12 @@
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\EcomAPI
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\appsettings.Development.json
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\appsettings.json
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\appsettings.Production.json
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\EcomAPI.dll
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\EcomAPI.deps.json
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\EcomAPI.runtimeconfig.json
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\EcomAPI.pdb
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\Microsoft.OpenApi.dll
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\AZURE\EcomAPI\EcomAPI\obj\Release\net8.0\linux-x64\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
