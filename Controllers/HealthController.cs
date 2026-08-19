@@ -25,6 +25,7 @@ namespace EcomAPI.Controllers
         [HttpGet("GetJSOn")]
         public IActionResult GetJSOn()
         {
+            //
             return Ok("GetJSOn");
         }
     }
